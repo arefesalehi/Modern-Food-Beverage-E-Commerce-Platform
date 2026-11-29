@@ -121,7 +121,8 @@ lg:pt-0 lg:static lg:flex lg:flex-row lg:justify-between lg:w-full lg:mt-0 lg:mr
 
               {/* آیتم‌ها */}
               <li className="py-2 px-4 flex justify-center cursor-pointer">
-                <Link href="/" className={styles.myNav}>
+                <Link href="/" className={styles.myNav}     onClick={() => setIsMenuOpen(false)}
+>
                   <span className="flex justify-center items-center">
                     <p>صفحه اصلی</p>
                     {/* <IoIosArrowDown className="mr-1 w-[11px]" /> */}
@@ -130,7 +131,8 @@ lg:pt-0 lg:static lg:flex lg:flex-row lg:justify-between lg:w-full lg:mt-0 lg:mr
               </li>
 
               <li className="py-2 px-4 flex justify-center cursor-pointer">
-                <span href="/" className={styles.myNav}>
+                <span href="/" className={styles.myNav}     onClick={() => setIsMenuOpen(false)}
+>
                   <Link href='/shop' className="flex justify-center items-center">
                     <p>فروشگاه</p>
                     {/* <IoIosArrowDown className="mr-1 w-[11px]" /> */}
@@ -139,7 +141,8 @@ lg:pt-0 lg:static lg:flex lg:flex-row lg:justify-between lg:w-full lg:mt-0 lg:mr
               </li>
 
               <li className="py-2 px-4 flex justify-center cursor-pointer">
-                <Link href="/contact-us" className={styles.myNav}>
+                <Link href="/contact-us" className={styles.myNav}     onClick={() => setIsMenuOpen(false)}
+>
                   <span className="flex justify-center items-center">
                     <p>تماس با ما</p>
                     {/* <IoIosArrowDown className="mr-1 w-[11px]" /> */}
@@ -148,7 +151,8 @@ lg:pt-0 lg:static lg:flex lg:flex-row lg:justify-between lg:w-full lg:mt-0 lg:mr
               </li>
 
               <li className="py-2 px-4 flex justify-center cursor-pointer">
-                <Link href="/about-us" className={styles.myNav}>
+                <Link href="/about-us" className={styles.myNav}     onClick={() => setIsMenuOpen(false)}
+>
                   <span className="flex justify-center items-center">
                     <p>درباره ما</p>
                     {/* <IoIosArrowDown className="mr-1 w-[11px]" /> */}
@@ -157,7 +161,8 @@ lg:pt-0 lg:static lg:flex lg:flex-row lg:justify-between lg:w-full lg:mt-0 lg:mr
               </li>
 
               <li className="py-2 px-4 flex justify-center cursor-pointer">
-                <Link href="/wishlists" className={styles.myNav}>
+                <Link href="/wishlists" className={styles.myNav}     onClick={() => setIsMenuOpen(false)}
+>
                   <span className="flex justify-center items-center">
                     <p>علاقه مندی ها</p>
                     {/* <IoIosArrowDown className="mr-1 w-[11px]" /> */}
@@ -168,7 +173,8 @@ lg:pt-0 lg:static lg:flex lg:flex-row lg:justify-between lg:w-full lg:mt-0 lg:mr
 
               {!isLogin ? (
                 <li className="p-4 flex justify-center cursor-pointer">
-                  <Link href="/login-register" className={styles.myNav}>
+                  <Link href="/login-register" className={styles.myNav}     onClick={() => setIsMenuOpen(false)}
+  >
                     <span className="flex justify-center items-center">
                       <p>ورود/عضویت</p>
                     </span>
@@ -176,7 +182,8 @@ lg:pt-0 lg:static lg:flex lg:flex-row lg:justify-between lg:w-full lg:mt-0 lg:mr
                 </li>
               ) : (
                 <li className="p-4 flex flex-col items-center cursor-pointer relative group">
-                  <Link href="/p-user" className={styles.myNav}>
+                  <Link href="/p-user" className={styles.myNav}     onClick={() => setIsMenuOpen(false)}
+>
                     <span className="flex justify-center items-center">
                       <p>حساب کاربری</p>
                       <IoIosArrowDown className="mr-1 w-[11px]" />
