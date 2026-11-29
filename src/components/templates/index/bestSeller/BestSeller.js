@@ -77,7 +77,7 @@ const BestSeller = ({ products, user }) => {
           >
             {list.map((product) => (
              <SwiperSlide key={product._id} className="!flex !justify-center">
-    <div className="w-[98%] max-w-[320px] sm:w-full sm:max-w-none">
+    <div className="w-[98%] max-w-[420px] sm:w-full sm:max-w-none">
       <ProductCard {...product} user={user} />
     </div>
   </SwiperSlide>
