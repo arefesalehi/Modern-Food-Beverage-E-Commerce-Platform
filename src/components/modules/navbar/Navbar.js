@@ -106,12 +106,11 @@ const Navbar = ({ isLogin, wishes }) => {
                 <IoMdClose className="text-white w-[35px] h-[23px]" />
               </button> */}
                 <ul
-    className={`items-center flex flex-col bg-[#85b130] lg:bg-black
-    justify-between fixed top-0 bottom-0
-    ${isMenuOpen ? 'right-0' : 'right-[-300px]'}
-    transition-[right] duration-300 ease-in-out
-    pt-[5%] w-[300px]
-    lg:pt-0 lg:static lg:flex lg:flex-row lg:w-full lg:mt-0 lg:mr-0`}
+    className={`items-center flex flex-col justify-start gap-1 bg-[#85b130] lg:bg-black fixed top-0 bottom-0
+${isMenuOpen ? 'right-0' : 'right-[-300px]'}
+transition-[right] duration-300 ease-in-out
+pt-[50px] w-[300px]
+lg:pt-0 lg:static lg:flex lg:flex-row lg:justify-between lg:w-full lg:mt-0 lg:mr-0`}
   >
     <button
       onClick={() => setIsMenuOpen(false)}
@@ -121,7 +120,7 @@ const Navbar = ({ isLogin, wishes }) => {
     </button>
 
               {/* آیتم‌ها */}
-              <li className="p-4 flex justify-center cursor-pointer">
+              <li className="py-2 px-4 flex justify-center cursor-pointer">
                 <Link href="/" className={styles.myNav}>
                   <span className="flex justify-center items-center">
                     <p>صفحه اصلی</p>
@@ -130,7 +129,7 @@ const Navbar = ({ isLogin, wishes }) => {
                 </Link>
               </li>
 
-              <li className="p-4 flex justify-center cursor-pointer">
+              <li className="py-2 px-4 flex justify-center cursor-pointer">
                 <span href="/" className={styles.myNav}>
                   <Link href='/shop' className="flex justify-center items-center">
                     <p>فروشگاه</p>
@@ -139,7 +138,7 @@ const Navbar = ({ isLogin, wishes }) => {
                 </span>
               </li>
 
-              <li className="p-4 flex justify-center cursor-pointer">
+              <li className="py-2 px-4 flex justify-center cursor-pointer">
                 <Link href="/contact-us" className={styles.myNav}>
                   <span className="flex justify-center items-center">
                     <p>تماس با ما</p>
@@ -148,7 +147,7 @@ const Navbar = ({ isLogin, wishes }) => {
                 </Link>
               </li>
 
-              <li className="p-4 flex justify-center cursor-pointer">
+              <li className="py-2 px-4 flex justify-center cursor-pointer">
                 <Link href="/about-us" className={styles.myNav}>
                   <span className="flex justify-center items-center">
                     <p>درباره ما</p>
@@ -157,7 +156,7 @@ const Navbar = ({ isLogin, wishes }) => {
                 </Link>
               </li>
 
-              <li className="p-4 flex justify-center cursor-pointer">
+              <li className="py-2 px-4 flex justify-center cursor-pointer">
                 <Link href="/wishlists" className={styles.myNav}>
                   <span className="flex justify-center items-center">
                     <p>علاقه مندی ها</p>
