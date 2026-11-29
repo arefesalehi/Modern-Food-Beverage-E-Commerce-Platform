@@ -95,7 +95,7 @@ const Navbar = ({ isLogin, wishes }) => {
 
           {/* منو */}
           <nav className="nav font-semibold text-lg">
-            <ul className={`items-center flex flex-col bg-[#85b130] lg:bg-black ئیjustify-between fixed top-0 bottom-0 ${isMenuOpen ? 'right-0' : 'right-[-300px]'} transition-all duration-300 pt-[5%] w-[300px] lg:pt-0 lg:static lg:flex lg:flex-row lg:w-full lg:mt-0 lg:mr-0`}>
+            {/* <ul className={`items-center flex flex-col bg-[#85b130] lg:bg-black ئیjustify-between fixed top-0 bottom-0 ${isMenuOpen ? 'right-0' : 'right-[-300px]'} transition-all duration-300 pt-[5%] w-[300px] lg:pt-0 lg:static lg:flex lg:flex-row lg:w-full lg:mt-0 lg:mr-0`}>
 
 
               <button
@@ -104,7 +104,21 @@ const Navbar = ({ isLogin, wishes }) => {
                ${isMenuOpen ? 'opacity-100  pointer-events-auto' : 'opacity-0 transition-all duration-100 pointer-events-none'}`}
               >
                 <IoMdClose className="text-white w-[35px] h-[23px]" />
-              </button>
+              </button> */}
+                <ul
+    className={`items-center flex flex-col bg-[#85b130] lg:bg-black
+    justify-between fixed top-0 bottom-0
+    ${isMenuOpen ? 'right-0' : 'right-[-300px]'}
+    transition-[right] duration-300 ease-in-out
+    pt-[5%] w-[300px]
+    lg:pt-0 lg:static lg:flex lg:flex-row lg:w-full lg:mt-0 lg:mr-0`}
+  >
+    <button
+      onClick={() => setIsMenuOpen(false)}
+      className="absolute right-[260px] top-[12px] lg:hidden cursor-pointer"
+    >
+      <IoMdClose className="text-white w-[35px] h-[23px]" />
+    </button>
 
               {/* آیتم‌ها */}
               <li className="p-4 flex justify-center cursor-pointer">
