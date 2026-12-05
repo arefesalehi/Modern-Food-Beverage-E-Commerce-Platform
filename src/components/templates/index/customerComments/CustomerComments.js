@@ -282,8 +282,8 @@ const CustomerComments = ({ comments }) => {
           />
         </div>
 
-        <div className=" w-full sm:w-1/2 mt-[35px] sm:mt-[23px] sm:m-auto    xl:ml-0  lg:mt-[52px] xl:mt-[120px] h-[320px] sm:h-[490px] xl:h-[700px]  ">
-          <h1 className="text-[#247654] text-5xl md:mt-20 lg:mt-0 flex justify-center items-center w-[370px] md:w-[400px] m-auto">
+        {/* <div className=" w-full sm:w-1/2 mt-[35px] sm:mt-[23px] sm:m-auto    xl:ml-0  lg:mt-[52px] xl:mt-[120px] h-[320px] sm:h-[490px] xl:h-[700px]  ">
+          <h1 className="text-[#247654] text-5xl md:mt-30 lg:mt-0 flex justify-center items-center w-[370px] md:w-[400px] m-auto">
             نظرات مشتریان
           </h1>
           <h3 className="font-bold text-2xl pt-10 flex justify-center items-center  w-[400px] m-auto">
@@ -340,7 +340,59 @@ const CustomerComments = ({ comments }) => {
               )
             })}
           </Swiper>
-        </div>
+        </div> */}
+        <div className="w-full sm:w-1/2 mt-[35px] sm:mt-[23px] sm:m-auto xl:ml-0 lg:mt-[52px] xl:mt-[120px] h-[320px] sm:h-[490px] xl:h-[700px] mx-auto">
+  <h1 className="text-[#247654] text-5xl md:mt-30 lg:mt-0 flex justify-center items-center w-[370px] max-w-full md:w-[400px] m-auto">
+    نظرات مشتریان
+  </h1>
+
+  <h3 className="font-bold text-2xl pt-10 flex justify-center items-center w-[400px] max-w-full m-auto">
+    مشتری درباره ما چه می گوید
+  </h3>
+
+  <Swiper
+    style={{
+      '--swiper-pagination-color': '#017446',
+      '--swiper-pagination-bullet-size': '10px',
+      '--swiper-pagination-bullet-horizontal-gap': '15px',
+    }}
+    spaceBetween={30}
+    pagination={{ clickable: true }}
+    loop={enableLoop}
+    autoplay={{ delay: 2000 }}
+    rewind={!enableLoop}
+    modules={[Pagination, Autoplay]}
+    className={`commentswiper ${styles.myswiper}`}
+  >
+    {comments.map((comment) => {
+      return (
+        <SwiperSlide key={comment._id}>
+          <div className="flex w-[350px] max-w-full lg:w-[500px] md:w-auto justify-center items-center h-auto pb-10 md:pb-20 p-5 md:mr-0 text-xl mx-auto">
+            <FaQuoteRight className="h-[200px] text-[#cccccc] md:mr-[-100px] xl:mr-0" />
+
+            <h3 className="flex flex-col text-justify">
+              {comment.body}
+
+              <span className="flex mt-5 mb-5 justify-center items-center">
+                {new Array(comment.score).fill(0).map((item, index) => (
+                  <FaStar key={index} className="text-yellow-400" />
+                ))}
+
+                {new Array(5 - comment.score).fill(0).map((item, index) => (
+                  <FaRegStar key={index} className="text-yellow-400" />
+                ))}
+              </span>
+
+              <p className="flex mt-5 mb-5 justify-center items-center">
+                {comment.username}- مشتری
+              </p>
+            </h3>
+          </div>
+        </SwiperSlide>
+      )
+    })}
+  </Swiper>
+</div>
       </div>
     </>
   )
