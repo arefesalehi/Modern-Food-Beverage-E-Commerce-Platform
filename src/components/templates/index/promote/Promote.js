@@ -43,7 +43,7 @@ const Promote = () => {
               آنچه را که می خواهید انتخاب کنید
             </p>
             <p className=" lg:text-3xl xl:text-4xl md:text-2xl mt-5 lg:font-normal text-2xl text-center md:text-right md:font-semi-bold ">زمان تحویل را انتخاب کنید</p>
-            <p className='mt-5 lg:text-xl  md:text-lg' data-aos='fade-up'  data-aos-duration="2000">
+            <p className='mt-5 lg:text-xl text-center  md:text-lg' data-aos='fade-up'  data-aos-duration="2000">
               لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ
               <br />
               و با استفاده از طراحان گرافیک است. چاپگرها و متون بلکه روزنامه

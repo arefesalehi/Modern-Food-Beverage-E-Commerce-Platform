@@ -106,11 +106,16 @@ const Navbar = ({ isLogin, wishes }) => {
                 <IoMdClose className="text-white w-[35px] h-[23px]" />
               </button> */}
                 <ul
-    className={`items-center flex flex-col justify-start gap-1 bg-[#85b130] lg:bg-black fixed top-0 bottom-0
-${isMenuOpen ? 'right-0' : 'right-[-300px]'}
-transition-[right] duration-300 ease-in-out
-pt-[50px] w-[300px]
-lg:pt-0 lg:static lg:flex lg:flex-row lg:justify-between lg:w-full lg:mt-0 lg:mr-0`}
+//     className={`items-center flex flex-col justify-start gap-1 bg-[#85b130] lg:bg-black fixed top-0 bottom-0
+// ${isMenuOpen ? 'right-0' : 'right-[-300px]'}
+// transition-[right] duration-300 ease-in-out
+// pt-[50px] w-[300px]
+// lg:pt-0 lg:static lg:flex lg:flex-row lg:justify-between lg:w-full lg:mt-0 lg:mr-0`}
+className={`items-center flex flex-col justify-start gap-3 bg-[#85b130] lg:bg-black fixed top-0 bottom-0
+  ${isMenuOpen ? 'right-0' : 'right-[-300px]'}
+  transition-[right] duration-300 ease-in-out
+  pt-[50px] w-[300px]
+  lg:gap-1 lg:pt-0 lg:static lg:flex lg:flex-row lg:justify-between lg:w-full lg:mt-0 lg:mr-0`}
   >
     <button
       onClick={() => setIsMenuOpen(false)}
@@ -120,7 +125,7 @@ lg:pt-0 lg:static lg:flex lg:flex-row lg:justify-between lg:w-full lg:mt-0 lg:mr
     </button>
 
               {/* آیتم‌ها */}
-              <li className="py-2 px-4 flex justify-center cursor-pointer">
+              <li className="py-2 px-4 flex justify-center cursor-pointer text-xl lg:text-lg">
                 <Link href="/" className={styles.myNav}     onClick={() => setIsMenuOpen(false)}
 >
                   <span className="flex justify-center items-center">
@@ -130,7 +135,7 @@ lg:pt-0 lg:static lg:flex lg:flex-row lg:justify-between lg:w-full lg:mt-0 lg:mr
                 </Link>
               </li>
 
-              <li className="py-2 px-4 flex justify-center cursor-pointer">
+              <li className="py-2 px-4 flex justify-center cursor-pointer text-xl lg:text-lg">
                 <span href="/" className={styles.myNav}     onClick={() => setIsMenuOpen(false)}
 >
                   <Link href='/shop' className="flex justify-center items-center">
@@ -140,7 +145,7 @@ lg:pt-0 lg:static lg:flex lg:flex-row lg:justify-between lg:w-full lg:mt-0 lg:mr
                 </span>
               </li>
 
-              <li className="py-2 px-4 flex justify-center cursor-pointer">
+              <li className="py-2 px-4 flex justify-center cursor-pointer text-xl lg:text-lg">
                 <Link href="/contact-us" className={styles.myNav}     onClick={() => setIsMenuOpen(false)}
 >
                   <span className="flex justify-center items-center">
@@ -150,7 +155,7 @@ lg:pt-0 lg:static lg:flex lg:flex-row lg:justify-between lg:w-full lg:mt-0 lg:mr
                 </Link>
               </li>
 
-              <li className="py-2 px-4 flex justify-center cursor-pointer">
+              <li className="py-2 px-4 flex justify-center cursor-pointer text-xl lg:text-lg">
                 <Link href="/about-us" className={styles.myNav}     onClick={() => setIsMenuOpen(false)}
 >
                   <span className="flex justify-center items-center">
@@ -160,7 +165,7 @@ lg:pt-0 lg:static lg:flex lg:flex-row lg:justify-between lg:w-full lg:mt-0 lg:mr
                 </Link>
               </li>
 
-              <li className="py-2 px-4 flex justify-center cursor-pointer">
+              <li className="py-2 px-4 flex justify-center cursor-pointer text-xl lg:text-lg">
                 <Link href="/wishlists" className={styles.myNav}     onClick={() => setIsMenuOpen(false)}
 >
                   <span className="flex justify-center items-center">
@@ -172,7 +177,7 @@ lg:pt-0 lg:static lg:flex lg:flex-row lg:justify-between lg:w-full lg:mt-0 lg:mr
 
 
               {!isLogin ? (
-                <li className="p-4 flex justify-center cursor-pointer">
+                <li className="p-4 flex justify-center cursor-pointer text-xl lg:text-lg">
                   <Link href="/login-register" className={styles.myNav}     onClick={() => setIsMenuOpen(false)}
   >
                     <span className="flex justify-center items-center">
