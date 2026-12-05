@@ -25,10 +25,6 @@
   .swiper-pagination-bullet{
     background-color: green;
   }
+
   
 
-  @media (max-width: 639px) {
-  .myswiper :global(.swiper-pagination) {
-    display: none;
-  }
-}
