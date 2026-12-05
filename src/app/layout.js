@@ -7,6 +7,7 @@ import ScrollToTop from "@/utils/scrollToTop";
 import { CartProvider } from "@/context/Cartcontex";
 import connectToDB from "@/configs/db";
 import wishlistModel from '@/models/wishlist'
+import productModel from '@/models/product'
 
 
 export const metadata = {
@@ -33,7 +34,7 @@ export default async function RootLayout({ children }) {
   if (user) {
     wishes = await wishlistModel
       .find({ user: user._id })
-      .populate('product', ' name ')
+      .populate({ path: 'product', model: productModel, select: 'name' })
       .lean()
 
   }

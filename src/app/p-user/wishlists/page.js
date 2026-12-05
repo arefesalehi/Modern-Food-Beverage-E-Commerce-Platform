@@ -1,7 +1,7 @@
 import UserPanelLayout from '@/components/layouts/UserPanelLayout'
-import WishlistBox from '@/components/templates/wishlists/WishlistBox'
 import React from 'react'
 import wishlistModel from '@/models/wishlist'
+import productModel from '@/models/product'
 import connectToDB from '@/configs/db'
 import { authUser } from '@/utils/serverHelpers'
 import UserPanelAlert from '@/components/modules/p-user/UserPanelAlert'
@@ -17,7 +17,7 @@ const page = async () => {
   if (user) {
     wishes = await wishlistModel
       .find({ user: user._id })
-      .populate({ path: 'product' })
+      .populate({ path: 'product', model: productModel })
       .lean()
     wishes = wishes.filter((wish) => wish.product)
   }

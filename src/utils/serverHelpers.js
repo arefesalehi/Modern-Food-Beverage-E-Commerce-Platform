@@ -4,7 +4,7 @@ import connectToDB from '@/configs/db'
 import userModel from '@/models/user'
 
 const authUser=async()=>{
-    connectToDB()
+    await connectToDB()
     const token = cookies().get('token')
     let user=null
 
@@ -19,7 +19,7 @@ const authUser=async()=>{
 }
 
 const authAdmin=async()=>{
-    connectToDB()
+    await connectToDB()
     const token = cookies().get('token')
     let user=null
 
