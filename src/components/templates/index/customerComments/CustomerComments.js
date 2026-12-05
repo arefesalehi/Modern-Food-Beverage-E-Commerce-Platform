@@ -270,23 +270,23 @@ const CustomerComments = ({ comments }) => {
       <div
         data-aos="fade-up"
         data-aos-duration="1000"
-        className="w-full mt-16 px-4 flex flex-col items-center justify-center gap-8 md:mt-[100px] md:h-[1000px] md:px-0 md:flex-nowrap md:mr-[15%] md:justify-center md:flex-col md:gap-0 lg:w-full lg:max-w-none lg:mt-[100px] lg:h-[470px] lg:flex-row lg:justify-between lg:items-start lg:mr-[50px] xl:mt-[295px] xl:h-[720px] xl:mr-[10%]"
+        className="w-full lg:h-[470px] xl:h-[720px] md:mt-[100px] xl:mt-[295px] lg:mt-[100px] md:h-[1000px] flex justify-between flex-col lg:flex-row    "
       >
-        <div className="w-full flex justify-center items-center md:w-[90%] md:mt-0 md:mx-auto md:h-[490px] lg:w-1/2 lg:mx-0 xl:h-[700px]">
+        <div className="lg:w-1/2 md:w-[90%] mt-20 md:mt-0 md:margin-auto lg:margin-0 h-[300px] sm:h-[490px] xl:h-[700px]  ">
           <Image
             src="/images/Capture620.PNG"
             width={850}
             height={700}
             alt="pic"
-            className="w-full max-w-[850px] h-auto mx-auto md:w-[850px] md:max-w-none md:mx-0 md:h-[700px]"
+            className=' '
           />
         </div>
 
-        <div className="w-full max-w-[600px] mx-auto text-center sm:w-1/2 sm:mt-[23px] sm:h-[490px] sm:max-w-none md:w-[90%] md:mt-0 md:mr-[-80px] lg:w-1/2 lg:mt-[52px] lg:mr-0 lg:text-right xl:ml-0 xl:mt-[120px] xl:h-[700px]">
-          <h1 className="text-[#247654] text-3xl  sm:w-[400px] sm:max-w-none sm:text-5xl md:mt-30 md:w-[400px] md:mx-auto lg:mt-0 lg:mx-0 lg:justify-start flex justify-center items-center w-full max-w-[400px] mx-auto">
+        <div className=" w-full sm:w-1/2 mt-[35px] sm:mt-[23px] sm:m-auto    xl:ml-0  lg:mt-[52px] xl:mt-[120px] h-[320px] sm:h-[490px] xl:h-[700px]  ">
+          <h1 className="text-[#247654] text-5xl md:mt-30 lg:mt-0 flex justify-center items-center w-[370px] md:w-[400px] m-auto">
             نظرات مشتریان
           </h1>
-          <h3 className="font-bold text-xl sm:text-2xl pt-6 sm:pt-10 sm:w-[400px] sm:max-w-none md:mx-auto flex justify-center items-center w-full max-w-[400px] mx-auto">
+          <h3 className="font-bold text-2xl pt-10 flex justify-center items-center  w-[400px] m-auto">
             مشتری درباره ما چه می گوید
           </h3>
 
@@ -309,9 +309,9 @@ const CustomerComments = ({ comments }) => {
             {comments.map((comment) => {
               return (
                 <SwiperSlide key={comment._id} className='mx-auto' >
-                  <div className="flex w-full max-w-[500px] mx-auto justify-center items-center h-auto pb-10 p-5 text-lg sm:text-xl md:w-auto md:pb-20 md:mr-0">
-                    <FaQuoteRight className="h-24 shrink-0 text-[#cccccc] md:h-[200px] md:mr-[-100px] xl:mr-0" />
-                    <h3 className='flex flex-col text-center md:text-justify'>
+                  <div className="flex w-[350px]  lg:w-[500px] md:w-auto  justify-center items-center h-auto pb-10 md:pb-20 p-5 md:mr-0   text-xl">
+                    <FaQuoteRight className="  h-[200px]  text-[#cccccc] md:mr-[-100px] xl:mr-0" />
+                    <h3 className='flex flex-col text-justify'>
                      
                     
                       {comment.body}
