@@ -26,11 +26,11 @@ const ProductCard = ({ img, name, price, _id, count, score, user }) => {
   const showDetail = () => {
     Swal.fire({
       html: `
-      <div style="display: flex;">
-        <div style='display:flex'>
+      <div class="show-detail-content" style="display: flex;">
+        <div class="show-detail-image" style='display:flex'>
           <img src="${img}" alt="Product Image" style="margin-right: 15px; margin-top:20px; width: 380px; height:379px; object-fit: cover;">
         </div>
-        <div style='display: flex;align-items: self-start;flex-direction: column;padding-right: 66px;' >
+        <div class="show-detail-info" style='display: flex;align-items: self-start;flex-direction: column;padding-right: 66px;' >
           <h4 style='font-size: 24px; margin-top: 60px; color: #3b3b3b;'>${name}</h4>  
           <h4 style='font-size: 24px; margin-top: 20px; color: darkgreen;'>${price} تومان</h4>  
           <h4 style='font-size: 15px; margin-top: 15px; font-weight:900 '>کد کالا : ${price}</h4> 
@@ -44,11 +44,11 @@ const ProductCard = ({ img, name, price, _id, count, score, user }) => {
               ${count} عدد در انبار
             </span>
           </p>
-          <div style="display:flex; margin-top: 34px;">
+          <div class="show-detail-actions" style="display:flex; margin-top: 34px;">
             <button style='justify-content: space-between;background: lightgray; border-radius: 20px; display: flex; padding: 15px;width: 137px;'>+<span>0</span><span>-</span><span></span></button>
             <button id="add-to-cart-btn" style='display: flex; padding: 15px;border:1px solid green;width: 215px;margin-right: 20px; justify-content: center; border-radius: 20px;'>افزودن به سبد خرید</button>
           </div>
-          <a href='/checkout'>
+          <a class="show-detail-checkout" href='/checkout'>
             <button style='width:373px; padding: 15px;background: darkgreen;border-radius: 20px;margin-top: 20px;color: white;'>خرید کنید</button>
           </a>
         </div>
