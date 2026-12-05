@@ -111,7 +111,7 @@ const Navbar = ({ isLogin, wishes }) => {
 // transition-[right] duration-300 ease-in-out
 // pt-[50px] w-[300px]
 // lg:pt-0 lg:static lg:flex lg:flex-row lg:justify-between lg:w-full lg:mt-0 lg:mr-0`}
-className={`items-center flex flex-col justify-start gap-3 bg-[#85b130] lg:bg-black fixed top-0 bottom-0
+className={`items-center flex flex-col justify-start gap-5 bg-[#85b130] lg:bg-black fixed top-0 bottom-0
   ${isMenuOpen ? 'right-0' : 'right-[-300px]'}
   transition-[right] duration-300 ease-in-out
   pt-[50px] w-[300px]

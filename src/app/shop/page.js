@@ -7,13 +7,14 @@ import menuModel from '@/models/menu'
 import productModel from '@/models/product'
 import Footer from '@/components/modules/footer/Footer'
 import NewsLetter from '@/components/templates/products/NewsLetter'
+import connectToDB from '@/configs/db'
 const page = async () => {
 
-  const menues = await menuModel.find({})
-  console.log('menus in shop =>', menues);
-
-  const products = await productModel.find({})
-  console.log('products in shop=>', products);
+  await connectToDB()
+  const [menues, products] = await Promise.all([
+    menuModel.find({}).lean(),
+    productModel.find({}).lean(),
+  ])
 
 
   return (
@@ -22,8 +23,8 @@ const page = async () => {
       </div>
       <Detailbar />
       <AllBreadCrumb route='فروشگاه' />
-      <ShopSlider menues={JSON.parse(JSON.stringify(menues))} />
-      <FilterShop products={JSON.parse(JSON.stringify(products))} />
+      <ShopSlider menues={menues} />
+      <FilterShop products={products} />
       <NewsLetter />
       <Footer />
 
