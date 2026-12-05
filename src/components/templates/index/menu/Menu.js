@@ -23,14 +23,14 @@ const Menu = ({ menus = [] }) => {
   return (
     <div className="w-full sm:h-[520px] h-auto pb-20 md:pb-0 lg:flex md:flex relative bg-[#02693a]">
       {/* Title section */}
-      <div className="w-[25%] m-auto lg:flex lg:flex-col lg:justify-center md:flex md:flex-col md:justify-center lg:items-center md:items-center text-white text-4xl">
+      <div className="w-[27%] m-auto lg:flex lg:flex-col lg:justify-center md:flex md:flex-col md:justify-center lg:items-center md:items-center text-white text-4xl">
         <span className="p-2 lg:p-0 md:p-0">
           <p>منوی امروز</p>
-          <p className="pt-5">منوی ما</p>
+          <p className="pt-5 text-center">منوی ما</p>
         </span>
 
         {/* Pagination */}
-        <div className="absolute bottom-[170px] left-0 right-[40px] lg:bottom-[170px] lg:right-[180px] md:bottom-[170px] md:right-[80px] justify-center">
+        <div className="hidden sm:block absolute bottom-[170px] left-0 right-[40px] lg:bottom-[170px] lg:right-[180px] md:bottom-[170px] md:right-[80px] justify-center">
           <div className={`custom-pagination ${styles.customPagination}`}></div>
         </div>
       </div>

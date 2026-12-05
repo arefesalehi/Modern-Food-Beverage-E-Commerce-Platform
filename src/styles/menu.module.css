@@ -14,8 +14,3 @@
   min-height: 334px;
 }
 
-@media (max-width: 639px) {
-  .myswiper :global(.swiper-pagination) {
-    display: none;
-  }
-}
