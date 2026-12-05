@@ -11,17 +11,16 @@ import Wishlistuserpanel from '@/components/templates/wishlists/Wishlistuserpane
 
 const page = async () => {
   let wishes = []
-  connectToDB()
+  await connectToDB()
   const user = await authUser()
-  console.log('USER=>', user)
 
   if (user) {
     wishes = await wishlistModel
       .find({ user: user._id })
       .populate({ path: 'product' })
       .lean()
+    wishes = wishes.filter((wish) => wish.product)
   }
-  console.log('WISHES=>', wishes)
 
   return (
     <>
