@@ -9,7 +9,7 @@ const Promote = () => {
           <div   className="lg:w-1/3   sm:order-3 md:order-none  flex flex-col justify-center sm:justify-center sm:items-center md:items-start  lg:justify-center md:justify-center lg:mt-0 lg:mb-0   md:mb-20 lg:mr-0 md:mr-5    md:h-auto ">
             <h1 className="text-[#0d623d] lg:text-4xl xl:text-5xl text-center md:text-right text-4xl mt-5  md:text-4xl lg:mt-0 md:mt-20 ">ما تضمین می کنیم</h1>
             <p className=" lg:text-3xl  xl:text-4xl md:text-3xl mt-5 text-center md:text-right text-3xl ">تحویل 30 دقیقه </p>
-            <p className="mt-5  lg:text-xl text-center md:text-right md:text-lg" data-aos='fade-up'  data-aos-duration="2000">
+            <p className="mt-5  lg:text-xl text-center md:text-right text-base md:text-lg" data-aos='fade-up'  data-aos-duration="2000">
               30 دقیقه ضمانت تحویل! بوتانیکا تنها شرکت غذایی است که
            <br/>
               تضمین می کند سفارش شما ظرف 30 دقیقه به دستتان می رسد یا
@@ -43,7 +43,7 @@ const Promote = () => {
               آنچه را که می خواهید انتخاب کنید
             </p>
             <p className=" lg:text-3xl xl:text-4xl md:text-2xl mt-5 lg:font-normal text-2xl text-center md:text-right md:font-semi-bold ">زمان تحویل را انتخاب کنید</p>
-            <p className='mt-5 lg:text-xl text-center  md:text-lg' data-aos='fade-up'  data-aos-duration="2000">
+            <p className='mt-5 lg:text-xl text-center text-base  md:text-lg' data-aos='fade-up'  data-aos-duration="2000">
               لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ
               <br />
               و با استفاده از طراحان گرافیک است. چاپگرها و متون بلکه روزنامه
