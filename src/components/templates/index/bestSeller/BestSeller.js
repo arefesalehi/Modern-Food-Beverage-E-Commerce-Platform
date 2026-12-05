@@ -91,6 +91,11 @@ const BestSeller = ({ products, user }) => {
           .best-seller-wrapper .swiper-pagination.swiper-pagination-clickable.swiper-pagination-bullets.swiper-pagination-horizontal {
             display: none !important;
           }
+          @media (max-width: 639px) {
+            .best-seller-wrapper .bestseller-swiper .swiper-slide > div > div > div {
+              margin-inline: auto !important;
+            }
+          }
         `}</style>
 
       </div>
