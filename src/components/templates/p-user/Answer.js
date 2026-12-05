@@ -8,7 +8,7 @@ const Answer = async ({ tickets }) => {
   return (
     <>
 
-      <div className="w-full h-[140px] rounded bg-[#02693a] mb-3">
+      <div className="w-[75%] h-[140px] rounded bg-[#02693a] mb-3">
         <div className="flex justify-between ">
           <div className="w-1/2 flex pt-2">
             <div className="w-[60px] mr-3 h-[60px] rounded-[50%] bg-green-400">
@@ -24,7 +24,7 @@ const Answer = async ({ tickets }) => {
           </div>
 
           <div className="w-1/2 flex  ">
-            <div className="w-[300px] justify-end  h-[80px] text-white ml-[20px] justify-left items-center rounded-[10px] flex">
+            <div className="w-[300px] pl-[70px] justify-end  h-[80px] text-white ml-[20px] justify-left items-center rounded-[10px] flex">
               {new Date(tickets.createdAt).toLocaleDateString('fa-ir')}
 
             </div>
