@@ -72,6 +72,14 @@ const UniqueProduct = ({ products , user }) => {
             ))}
           </Swiper>
         )}
+        <style jsx global>{`
+          @media (max-width: 639px) {
+            .unique-product-section .mySwiper .swiper-slide > div > div {
+              margin-inline: auto !important;
+            }
+          }
+        `}</style>
+          
       </div>
 
 

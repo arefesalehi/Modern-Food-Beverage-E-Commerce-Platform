@@ -97,6 +97,7 @@ const BestSeller = ({ products, user }) => {
             }
           }
         `}</style>
+        
 
       </div>
     </div>
