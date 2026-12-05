@@ -44,7 +44,7 @@ const page = async ({ params }) => {
                   <div className='w-1/2'>
 
                   </div>
-                  <div className="w-1/2  flex justify-end flex-col">
+                  <div className="w-[85%] flex justify-end flex-col">
                     <div className="w-full h-[140px] rounded bg-gray-100  border-2 border-[#02693a]">
                       <div className="flex justify-between ">
                         <div className="w-1/2 flex pt-2">
@@ -65,7 +65,7 @@ const page = async ({ params }) => {
                           </div>
                         </div>
                         <div className="w-1/2 flex justify-end  ">
-                          <div className="w-[300px] h-[80px] text-black ml-20 justify-left items-center rounded-[10px] flex">
+                          <div className="w-[300px] h-[80px] m-[10px] text-black ml-20 justify-left items-center rounded-[10px] flex">
                             15/6/04<span className="mr-2">8:56 pm</span>
                           </div>
                         </div>
