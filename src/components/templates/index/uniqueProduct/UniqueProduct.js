@@ -73,6 +73,12 @@ const UniqueProduct = ({ products , user }) => {
           </Swiper>
         )}
         <style jsx global>{`
+          @media (min-width: 730px) {
+            .unique-product-section .swiper-grid > .swiper-wrapper,
+            .unique-product-section .swiper.swiper-initialized.swiper-horizontal.swiper-rtl.mySwiper.flex {
+              padding-top: 7%;
+            }
+          }
           @media (max-width: 639px) {
             .unique-product-section .mySwiper .swiper-slide > div > div {
               margin-inline: auto !important;

@@ -194,7 +194,7 @@ const Register = ({ showLoginForm }) => {
                 <p className="flex justify-center items-center  mt-10">
                   {' '}
                   قبلا ثبت نام کرده اید ؟
-                  <span className="text-[#2cb571]" onClick={showLoginForm}>
+                  <span className="text-[#2cb571] cursor-pointer" onClick={showLoginForm}>
                     {' '}
                     ورود به صفحه لاگین
                   </span>

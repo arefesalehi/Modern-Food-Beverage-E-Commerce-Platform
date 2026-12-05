@@ -4,3 +4,7 @@
 .wrapper :global(.best-seller-wrapper) .swiper-pagination {
     display: none !important;
   }
+/* 
+  .swiper-grid>.swiper-wrapper, .swiper.swiper-initialized.swiper-horizontal.swiper-rtl.mySwiper.flex{
+    padding-top: 7%;
+  } */

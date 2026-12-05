@@ -168,7 +168,7 @@ const Login = ({ showRegisterForm }) => {
                   {' '}
                   حساب کاربری ندارید؟
            
-                  <span className="text-[#2cb571]" onClick={showRegisterForm}>
+                  <span className="text-[#2cb571] cursor-pointer" onClick={showRegisterForm}>
                     {' '}
                     ورود به صفحه ثبت نام
                   </span>

@@ -272,7 +272,7 @@ const CustomerComments = ({ comments }) => {
         data-aos-duration="1000"
         className="w-full lg:h-[470px] xl:h-[720px] md:mt-[100px] xl:mt-[295px] lg:mt-[100px] md:h-[1000px] flex justify-between flex-col lg:flex-row    "
       >
-        <div className="lg:w-1/2 md:w-[90%] mt-20 md:mt-0 md:margin-auto lg:margin-0 h-auto  md:h-[300px] sm:h-[490px] xl:h-[700px]  ">
+        <div className="lg:w-1/2 md:w-[90%] mt-20 md:mt-0 md:margin-auto lg:margin-0 h-auto  sm:h-[490px] xl:h-[700px]  ">
           <Image
             src="/images/Capture620.PNG"
             width={850}
